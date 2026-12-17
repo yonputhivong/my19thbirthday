@@ -63,7 +63,7 @@ h2{font-size:clamp(2.2rem,7vw,4rem);text-shadow:0 3px 0 var(--red)}
   <h1>Happy Birthday <span class="name">to me!</span></h1>
   <div class="age" aria-label="19 years old">19</div>
   <p class="sub">18 December. Another year older and it’s Christmas week. Merry Christmas and enjoy your day! 🎄</p>
-  <a class="next" href="#cake">Scroll down for your cake ↓</a>
+  <a class="next" href="#cake">Scroll down  ↓</a>
 </section>
 
 <section id="cake">
@@ -140,7 +140,7 @@ document.addEventListener('visibilitychange',()=>{if(!started)return;document.hi
 $('#candles').innerHTML=[[122,'#e63946'],[150,'#f8fbff'],[178,'#2a9d5c']].map(([x,c])=>`<g transform="translate(${x},70)"><rect x="-4" y="0" width="8" height="42" rx="2" fill="${c}"/><rect x="-4" y="10" width="8" height="5" fill="#ffd166" opacity=".8"/><rect x="-4" y="26" width="8" height="5" fill="#ffd166" opacity=".8"/><rect x="-.8" y="-4" width="1.6" height="5" fill="#333"/><path class="smoke" d="M0 -6q-7-10 0-18t0-18"/><g class="flame"><ellipse cy="-11" rx="6" ry="11" fill="#ff9f1c"/><ellipse cy="-8" rx="3" ry="6" fill="#fff3b0"/></g></g>`).join('');
 let out=false;const blow=$('#blow'),wish=$('#wish'),cakeSvg=$('#cakeSvg');
 blow.onclick=()=>{out=!out;cakeSvg.classList.toggle('blown',out);blow.blur();
-if(out){boom();wish.textContent='Make a wish ✨ May this year be your best one yet!';blow.textContent='🕯️ Light them again';
+if(out){boom();wish.textContent='✨ May this year be your best one yet!';blow.textContent='🕯️ Light them again';
 if(started&&ctx){clearTimeout(timer);newBus();timer=setTimeout(xmas,seq(HB,.42,1)+900)}}
 else{wish.textContent='';blow.textContent='💨 Blow the candles'}};
 
